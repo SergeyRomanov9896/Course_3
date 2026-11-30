@@ -98,3 +98,4 @@ def get_aircraft(countries: dict) -> dict:
         time.sleep(1.1)
 
     return result
+

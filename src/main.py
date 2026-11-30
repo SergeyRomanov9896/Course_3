@@ -1,13 +1,13 @@
 import psycopg2
 
-from src.api import (
+from api import (
     get_aircraft,
     get_coordinates,
     load_cache,
     writing_coordinates_to_cache,
 )
-from src.db.config import load_db_config
-from src.db.db_manager import DBManager
+from db.config import load_db_config
+from db.db_manager import DBManager
 
 PATH = "data/coordinates.json"
 
